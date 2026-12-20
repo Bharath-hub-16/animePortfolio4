@@ -1,0 +1,9 @@
+{
+  "name": "b-bharath-portfolio",
+  "private": true,
+  "scripts": {
+    "dev": "node dev.mjs",
+    "mobile": "node dev.mjs --mobile",
+    "start": "node dev.mjs"
+  }
+}
