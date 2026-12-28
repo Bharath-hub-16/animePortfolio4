@@ -1,8 +1,18 @@
 # Portfolio photography
 
-The built-in OpenAI image generation tool produced these assets. The portrait is a studio-style reinterpretation of the supplied selfie. The project covers are illustrations of each project's subject. The site serves the images as WebP files.
+The built-in OpenAI image generation tool edited the [earlier portrait](assets/bharath.png) to remove the phone and lower the arms. The portfolio uses the WebP version below.
 
-## [Portrait](assets/bharath.webp)
+## [Current portrait](assets/bharath-portrait.webp)
+
+```text
+Use case: precise-object-edit
+Asset type: square black-and-white photographic portrait for a personal portfolio.
+Input: The supplied black-and-white portrait is the exact edit target.
+Perform a single localized edit below the chin. Remove the phone completely. Lower both arms into a relaxed resting position alongside his torso with hands, wrists and forearms naturally out of frame below the bottom edge. Reconstruct the area that the phone, hands and raised forearms covered with the continuation of his existing matte black button-down shirt, its open collar, small dark buttons, natural fabric folds and the same fine dark necklace cord. Keep a naturally modest shirt opening. Match the existing light and shadows on the fabric.
+Preserve the entire upper portion exactly as photographed. Keep his exact face, head angle, downward gaze, expression, skin texture, beard and hair, the same shoulder position, body proportions, clothing, lighting, deep black background and precise scale and framing. No retouching of his features. Do not change the head or shift the subject. Preserve every strand of the rim-lit hair, the existing space above it, and the original square format. No phone, no visible hands, no new props, no text, graphics, or watermark.
+```
+
+## [Previous portrait](assets/bharath.webp)
 
 Use case: identity-preserve
 Asset type: Full-bleed photographic portrait for a professional developer's personal website.
