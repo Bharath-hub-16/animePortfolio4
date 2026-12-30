@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#080808">
   <title>B Bharath — Full-Stack Developer</title>
-  <meta name="description" content="B Bharath’s portfolio of full-stack web applications, Python projects and interactive JavaScript experiments.">
+  <meta name="description" content="B Bharath, a full-stack developer and computer science graduate. Explore my MERN internship at Ramaiah Academy Foundation, rental platform, Python chatbot and JavaScript game.">
   <meta property="og:title" content="B Bharath — Full-Stack Developer">
-  <meta property="og:description" content="Explore my projects in web development and Python, from a vacation rental platform to a rule-based chatbot.">
+  <meta property="og:description" content="Explore my work with the MERN stack, including a job portal I built at Ramaiah Academy Foundation and a vacation rental platform.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="assets/bharath-portrait.webp">
   <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
@@ -50,6 +50,7 @@
 
   <nav class="sections" id="section-nav" aria-label="Sections">
     <a href="#about" aria-current="location">About</a>
+    <a href="#experience">Experience</a>
     <a href="#projects">Projects</a>
     <a href="#skills">Skills</a>
     <a href="#education">Education</a>
@@ -71,7 +72,7 @@
         <p class="eyebrow">Hello, I’m</p>
         <h1 id="intro">B Bharath<span class="period">.</span></h1>
         <p class="role">Full-Stack Developer</p>
-        <p class="summary">I’m a computer science graduate building web apps with the MERN stack and exploring AI with Python.</p>
+        <p class="summary">I build web apps with the MERN stack, from a job portal to a vacation rental platform.</p>
       </div>
       <a class="explore" href="#about">
         <span class="circle"><svg class="icon" aria-hidden="true"><use href="#down"/></svg></span>
@@ -96,11 +97,28 @@
         <div class="bio">
           <h2 id="about-title">From the browser <br>to the database<span class="period">.</span></h2>
           <div class="prose">
-            <p>I like working on both sides of a web app. For my rental platform, I built the forms people use to post a stay, the API that saves it and the map that shows where it is.</p>
-            <p>I studied computer science in Ballari, Karnataka, and trained in full-stack development at Ramaiah Academy. I also write Python and have solved more than 50 data structures and algorithms problems on LeetCode.</p>
+            <p>I’m a computer science and engineering graduate from Ballari, Karnataka. I’ve built and deployed web apps with React, Node.js, Express and MongoDB.</p>
+            <p>On my rental platform, I built the form hosts use to list a home, the API that saves the details and the map that shows guests where it is.</p>
+            <p>I also write Python and have solved 50+ data structures and algorithms problems on LeetCode.</p>
             <a class="text-link" href="assets/Bharath-Resume.pdf" download="B-Bharath-Resume.pdf">Download résumé <svg class="icon" aria-hidden="true"><use href="#down"/></svg></a>
           </div>
         </div>
+      </section>
+
+      <section class="chapter split" id="experience" aria-labelledby="experience-title">
+        <div>
+          <p class="eyebrow">Internship</p>
+          <h2 id="experience-title">Experience<span class="period">.</span></h2>
+        </div>
+        <article class="timeline">
+          <p class="caption">Feb – May 2026 <span>90 days</span></p>
+          <h3>MERN Stack Intern</h3>
+          <p class="employer">Ramaiah Academy Foundation</p>
+          <div class="prose">
+            <p>For my capstone, I built a job portal. I wrote REST APIs in Node.js and Express.js to handle requests and authenticate users.</p>
+            <p>I organized the code into models, views and controllers (MVC). I used Mongoose to create, read, update and delete records in MongoDB.</p>
+          </div>
+        </article>
       </section>
 
       <section class="chapter projects" id="projects" aria-labelledby="projects-title">
@@ -109,10 +127,10 @@
         <article class="project">
           <div class="art"><img src="assets/stays.webp" width="1536" height="1024" alt="A hillside vacation home at dusk" loading="lazy"></div>
           <div class="description">
-            <p class="caption"><span>01</span> Full-stack web app</p>
+            <p class="caption"><span>01</span> Mar – Jun 2026</p>
             <h3>Vacation rentals</h3>
             <p>I built an Airbnb-inspired platform where hosts can publish listings with photos and guests can explore locations on a map and leave reviews.</p>
-            <p class="stack">MongoDB · Express · React · Node.js · Mapbox</p>
+            <p class="stack">MongoDB · Express.js · React · Node.js · Mapbox</p>
             <div class="actions">
               <!-- Restore the live link once https://airbnb-1-kqw1.onrender.com/ serves the listings again. -->
               <button class="text-link" data-dialog="rental-details" aria-haspopup="dialog" hidden>Project details <span aria-hidden="true">+</span></button>
@@ -120,26 +138,26 @@
           </div>
         </article>
         <article class="project">
+          <div class="art"><img src="assets/chatbot.webp" width="1536" height="1024" alt="An amber command prompt on a vintage computer" loading="lazy"></div>
+          <div class="description">
+            <p class="caption"><span>02</span> Feb 2026</p>
+            <h3>Python chatbot</h3>
+            <p>My rule-based chatbot greets you based on the time of day. Each time you type a message, a Python function checks for keywords and looks up a reply in a dictionary.</p>
+            <p class="stack">Python · Dictionaries · Conditionals · Loops</p>
+            <button class="text-link" data-dialog="chat-details" aria-haspopup="dialog" hidden>Try a sample <span aria-hidden="true">+</span></button>
+          </div>
+        </article>
+        <article class="project">
           <div class="art"><img src="assets/simon.webp" width="1536" height="1024" alt="Four colorful illuminated arcade buttons" loading="lazy"></div>
           <div class="description">
-            <p class="caption"><span>02</span> Browser game</p>
+            <p class="caption"><span>03</span> Sep – Oct 2025</p>
             <h3>Simon Says</h3>
-            <p>Watch the colors light up, then repeat the sequence. I programmed the pattern generator, sound cues and scoring so each round adds one more step to remember.</p>
+            <p>Watch the colors light up, listen to the sound cues and repeat the sequence. I wrote the game logic to check each move, track the score and add one more step each round.</p>
             <p class="stack">JavaScript · HTML5 · CSS3</p>
             <div class="actions">
               <a class="text-link" href="https://simon-says-game-beige-eight.vercel.app/" target="_blank" rel="noopener">Play game <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
               <a class="text-link" href="https://github.com/Bharath-hub-16/Simon-Says-Game" target="_blank" rel="noopener">GitHub <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
             </div>
-          </div>
-        </article>
-        <article class="project">
-          <div class="art"><img src="assets/chatbot.webp" width="1536" height="1024" alt="An amber command prompt on a vintage computer" loading="lazy"></div>
-          <div class="description">
-            <p class="caption"><span>03</span> Command-line tool</p>
-            <h3>Python chatbot</h3>
-            <p>I built a rule-based chatbot that greets you based on the time of day. It matches keywords to a dictionary of replies and keeps the conversation going in a loop.</p>
-            <p class="stack">Python · Dictionaries · Control flow</p>
-            <button class="text-link" data-dialog="chat-details" aria-haspopup="dialog" hidden>Try a sample <span aria-hidden="true">+</span></button>
           </div>
         </article>
         <div class="more">
@@ -156,11 +174,11 @@
         </div>
         <dl class="skills-list">
           <div><dt>Languages</dt><dd>Python, JavaScript, C++</dd></div>
-          <div><dt>Frontend</dt><dd>React, HTML5, CSS3</dd></div>
-          <div><dt>Backend</dt><dd>Node.js, Express, REST APIs</dd></div>
+          <div><dt>Frontend</dt><dd>React.js, HTML5, CSS3</dd></div>
+          <div><dt>Backend</dt><dd>Node.js, Express.js, REST APIs</dd></div>
           <div><dt>Databases</dt><dd>MongoDB, Mongoose, SQL</dd></div>
           <div><dt>Tools</dt><dd>GitHub, Docker, GitHub Actions</dd></div>
-          <div><dt>Foundations</dt><dd>Data structures, algorithms, object-oriented programming</dd></div>
+          <div><dt>Foundations</dt><dd>Data structures and algorithms, problem solving, object-oriented programming</dd></div>
         </dl>
       </section>
 
@@ -176,12 +194,12 @@
             <p>Rao Bahadur Y. Mahabaleswarappa Engineering College, Ballari</p>
           </article>
           <article>
-            <p class="caption">2021 – 2022 <span>84.16%</span></p>
+            <p class="caption">Jun 2021 – Mar 2022 <span>84.16%</span></p>
             <h3>Class 12</h3>
             <p>Satyam P U College, Ballari</p>
           </article>
           <article>
-            <p class="caption">2019 – 2020 <span>71%</span></p>
+            <p class="caption">Jun 2019 – Mar 2020 <span>71%</span></p>
             <h3>Class 10</h3>
             <p>Satyam International School, Ballari</p>
           </article>
@@ -190,18 +208,24 @@
 
       <section class="chapter split credentials" id="certifications" aria-labelledby="credentials-title">
         <div>
-          <p class="eyebrow">Training</p>
+          <p class="eyebrow">Credentials</p>
           <h2 id="credentials-title">Certifications<span class="period">.</span></h2>
         </div>
         <div class="timeline">
           <article>
-            <p class="caption">Ramaiah Academy</p>
-            <h3>MERN Stack</h3>
-            <p>From February to July 2026, I built REST APIs, added session-based authentication and connected Express applications to MongoDB using Mongoose.</p>
+            <p class="caption">Forage <span>Dec 2026</span></p>
+            <h3>Deloitte Australia Technology Job Simulation</h3>
+            <a class="text-link" href="https://www.theforage.com/completion-certificates/9PBTqmSxAf6zZTseP/udmxiyHeqYQLkTPvf_9PBTqmSxAf6zZTseP_6b34b01a09fc54cc8c321053_1798616142248_completion_certificate.pdf" target="_blank" rel="noopener" aria-label="View certificate for the Deloitte Australia Technology Job Simulation">View certificate <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
+          </article>
+          <article>
+            <p class="caption">Ramaiah Academy Foundation <span>May 2026</span></p>
+            <h3>MERN Stack Internship Certificate</h3>
+            <a class="text-link" href="https://drive.google.com/file/d/1W7QdLr_bJM8as4-n96yubyjLlao7Bd7p/view" target="_blank" rel="noopener" aria-label="View certificate for the MERN Stack Internship">View certificate <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
           </article>
           <article>
             <p class="caption">Apna College</p>
-            <h3>Data Structures and Algorithms</h3>
+            <h3>Data Structures and Algorithms in C++</h3>
+            <a class="text-link" href="https://drive.google.com/file/d/18AJgpebkOAt7X18ozV-d_0xah_atF1KR/view" target="_blank" rel="noopener" aria-label="View certificate for Data Structures and Algorithms in C++">View certificate <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
           </article>
         </div>
       </section>
@@ -235,7 +259,7 @@
     <h2 id="rental-title">Vacation rentals<span class="period">.</span></h2>
     <div class="prose">
       <h3>Listings and reviews</h3>
-      <p>I separated routes, database models and views using the MVC pattern. I used Express and Mongoose to create, read, update and delete listings and reviews.</p>
+      <p>I organized the app into models, views and controllers. I used Express.js and Mongoose to build REST APIs for creating, reading, updating and deleting listings and reviews in MongoDB.</p>
       <h3>Accounts and photos</h3>
       <p>Passport.js handles sign-in and Express sessions keep users logged in. Cloudinary stores property photos, and Mapbox plots each rental on a map.</p>
     </div>

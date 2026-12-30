@@ -261,8 +261,12 @@ h2 { font-size: clamp(64px, 7.5vw, 138px); letter-spacing: -.015em; }
 dd { font-size: clamp(17px, 1.4vw, 24px); letter-spacing: -.025em; }
 .timeline article + article { margin-top: 2.45rem; padding-top: 2.45rem; }
 .timeline .caption { justify-content: space-between; }
+.timeline .caption span { flex-shrink: 0; }
 .timeline h3 { color: var(--ink); font-size: clamp(25px, 2.2vw, 40px); margin-top: .53em; }
 .timeline h3 + p { margin-top: .6em; }
+.timeline .employer { margin-top: .25em; color: var(--ink); font-weight: 500; }
+.timeline .prose { margin-top: 1.2em; }
+.timeline .text-link { margin-top: 1rem; }
 .contact h2 { font-size: clamp(100px, 15vw, 246px); margin-top: .25em; }
 .email-row { position: relative; display: flex; width: fit-content; gap: 16px; align-items: center; margin: 24px 0 40px; }
 .email-row a { font-size: clamp(18px, 2.25vw, 42px); letter-spacing: -.035em; }
@@ -335,7 +339,7 @@ dialog h3 { color: var(--ink); margin: 25px 0 10px; font-size: 1.28rem; }
     justify-content: flex-start;
     flex: none; counter-increment: section;
     font: 400 clamp(31px, min(10.8vw, 6svh), 62px)/1 var(--display);
-    padding: clamp(12px, 2.15svh, 24px) 0; border-bottom: var(--line);
+    padding: clamp(8px, 1.8svh, 24px) 0; border-bottom: var(--line);
     color: #d5d4d1;
   }
   .sections > a::before {
